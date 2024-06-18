@@ -1,1 +1,0 @@
-Instructions de configuration coté backend pour les fonctionnalités mises en place
