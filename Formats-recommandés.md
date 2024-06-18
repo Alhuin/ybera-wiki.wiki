@@ -18,7 +18,8 @@
 > 250 x 400
 
 ### Outils
-
+- [GIMP Online](https://fixthephoto.com/online-gimp-editor.html)
+- Photoshop
 
 # Vidéos
 
@@ -37,3 +38,6 @@
 > 360 x 640
 * Vidéos de gallerie
 > 550 x 550
+
+### Outils
+- [Handbrake](https://handbrake.fr/)
