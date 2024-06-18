@@ -1,6 +1,6 @@
 # Ajouter un témoignage vidéo
 * Ajouter la vidéo à la médiathèque
-> (360 x 640 / mp4 / h.264 / 1080p max) => [formats recommandés pour les vidéos](https://github.com/Alhuin/ybera-wiki/wiki/Formats-recommand%C3%A9s#videos)
+> (360 x 640 / mp4 / h.264 / 1080p max) => [formats recommandés pour les vidéos](https://github.com/Alhuin/ybera-wiki/wiki/Formats-recommand%C3%A9s#vidéos)
 * Choisir une image mise en avant, elle sera utilisée comme miniature:
 > (250 x 400 / webP / 72dpi) => [formats recommandés pour les images](https://github.com/Alhuin/ybera-wiki/wiki/Formats-recommand%C3%A9s#images)
 
