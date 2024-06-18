@@ -15,4 +15,25 @@
 * Image mise en avant, Images de la gallerie & Image au hover des caroussels:
 > 680 x 680 ou 800 x 800
 * Image au hover des témoignages vidéo:
-> 320 x 640
+> 250 x 400
+
+### Outils
+
+
+# Vidéos
+
+### Formats des vidéos
+* format
+> mp4
+* encodage
+> h.264
+* résolution
+> 1920×1080 (1080p) pas besoin de plus
+* Utiliser Handbrake:
+> <img width="891" alt="handbrake-annotated-6-steps" src="https://github.com/Alhuin/ybera-wiki/assets/29608747/bda9040b-8c6f-4019-b5da-bc1cca81557b">
+
+### Taille des vidéos
+* Témoignages mis en avant
+> 360 x 640
+* Vidéos de gallerie
+> 550 x 550
