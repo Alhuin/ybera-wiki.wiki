@@ -39,7 +39,8 @@
 # Définir les prix en fonction des rôles
 - Page Produit > Données Produit > Général
 - Définir le prix pour le role voulu
-> Non connecté: prix de base
+> Non connecté: Tarif régulier
+
 > Le panier met à jour les prix automatiquement en cas de connexion
 <img width="1215" alt="Screenshot 2024-06-18 at 19 18 01" src="https://github.com/Alhuin/ybera-wiki/assets/29608747/6d067ef5-cda3-4ee8-9da9-62e4f810df39">
 
