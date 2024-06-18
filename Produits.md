@@ -26,6 +26,10 @@
 - Choisir parmis les types de cheveux disponibles
 > <img alt="Screenshot 2024-06-18 at 19 10 38" src="https://github.com/Alhuin/ybera-wiki/assets/29608747/bd610186-8615-4b01-bce4-1a5527382d4e">
 - Le produit apparaitra dans les recherches par type de cheveux (par le menu et les filtres de la boutique)
+- Une liste des types de cheveux configurés sera affichée sur la page produit
+> <img alt="Screenshot 2024-06-18 at 20 05 48" src="https://github.com/Alhuin/ybera-wiki/assets/29608747/860ce6ac-5b43-431f-8313-9017632b5fdd">
+> Si aucun type de cheveux n'a été sélectionné, la section `Types de cheveux` n'apparaitra pas
+
 
 # Définir les produits recommandés pour un produit (Compléter ma routine)
 - Page Produit > Détails du Produit > Type de cheveux
